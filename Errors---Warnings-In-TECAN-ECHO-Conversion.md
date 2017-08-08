@@ -43,6 +43,12 @@ something is wrong with either the naming of the input file or something is wron
 
 ECHO conversion: 
 
-### Category 4: 
+### Category 4: ECHO Liquid Detection Errors (Transfer Volume)
+### Note: first error is a type error, second is a value error 
+
+| Error | Meaning |
+| ------------- | ------------- |
+| Liquid Detection Error | The transfer volume is not an integer (from ECHO CSV file) | 
+
 
 
