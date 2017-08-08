@@ -6,7 +6,9 @@ The Conversion works perfectly, but errors can still occur with faulty input and
 
 Trying to capture EVERY SINGLE error from the TECAN robot or the ECHO robot is an exercise in futility. 
 
-To simplify my task and your "debugging / troubleshooting" workload, I have managed to reduce the total amount of potential errors to just a mere 6 total categories (3 for TECAN and 3 for ECHO). In addition, 2 very simple warnings to email the user the error (Gmail by default, since Boston University Server does not allow spam messaging).
+To simplify my task and your "debugging / troubleshooting" workload, I have managed to reduce the total amount of potential errors to just a mere 6 total categories (3 for TECAN and 3 for ECHO). 
+
+In addition, 2 very simple warnings to email the user the error (Gmail by default, by Boston University Server, does not allow spam messaging).
 
 TECAN conversion: 
 
@@ -49,6 +51,32 @@ ECHO conversion:
 | Error | Meaning |
 | ------------- | ------------- |
 | Liquid Detection Error | The transfer volume is not an integer (from ECHO CSV file) | 
+| Liquid Detection Error | The transfer volume is either negative (below 0.0) or greater than allocated transfer volume (default from CIDAR is 100.0 uL) |
+
+### Category 5: Well Error (we assume the user will not forget the plate name) 
+
+| Error | Meaning |
+| ------------- | ------------- |
+| Source Well Error | Source well is missing/incorrect from the ECHO CSV file | 
+| Destination Well Error | Destination well is missing/incorrect from the ECHO CSV file | 
+
+### Category 6: User usage error
+| Error | Meaning | 
+| ------------- | ------------- |
+| `Usage: ./echo_converter.py <input file> <output file>` | The user is missing either an input file (CSV / GWL) or output file (GWL / CSV) or potentially even both | 
+
+### Warning 1: The subject is not defined for sending TECAN / ECHO robot error 
+
+### Warning 2: The recipient is not defined for sending TECAN / ECHO robot error 
+
+The errors will be explained in detail in the Youtube video. 
+
+Consult Jason Lu (jasonlu6@bu.edu) or put a comment in the "Issues" tab in the repository if any other error(s) should occur and is not documented in the tables above. 
+
+
+ 
+
+
 
 
 
