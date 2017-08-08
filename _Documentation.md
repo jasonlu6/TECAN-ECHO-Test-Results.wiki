@@ -1,7 +1,7 @@
 ##Usage of TECAN / ECHO Converter (via command line): 
 
-## The reason to use command line is to show how to convert two scripts of INPUT and OUTPUT, 
-## not necessarily simple file convert from one form to another. 
+## The reason to use the command line is to show how to convert two scripts of INPUT and OUTPUT, 
+not necessarily simple file convert from one form to another. 
 
 To convert from Tecan to Echo, use the following command in Terminal / Command Line: 
 
