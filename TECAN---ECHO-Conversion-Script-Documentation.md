@@ -2,6 +2,8 @@
 
 ## The reason to use the command line is to show how to convert two scripts of INPUT and OUTPUT from the system.
 
+## TECAN TO ECHO CONVERSION: 
+
 To convert from Tecan to Echo, use the following command in Terminal / Command Line: 
 
 `user$ python tecan_converter.py <input file> <output file>`
@@ -9,6 +11,8 @@ To convert from Tecan to Echo, use the following command in Terminal / Command L
 Example usage: (for completion): 
 
 `python tecan_converter.py Assembly_11_Tecan.gwl Assembly_check7_Echo.csv`
+
+## ECHO TO TECAN CONVERSION: 
 
 To convert from Echo to Tecan, use the following command in Terminal / Command Line: 
 
