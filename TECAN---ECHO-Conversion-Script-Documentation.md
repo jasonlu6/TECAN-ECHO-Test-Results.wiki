@@ -20,6 +20,6 @@ Example usage (for completion):
 
 ### Error: if the input file nor output file (or even both) are not specified, then the conversion script will throw an error to the user: 
 
-`Usage: ./echo_converter.py <input file> <output file>`
+`Usage: python echo_converter.py <input file> <output file>`
 
 See the CIDAR documentation for explicit usage of TECAN / ECHO robotic automation scripts. 
