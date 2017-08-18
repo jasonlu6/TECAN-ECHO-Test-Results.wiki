@@ -12,6 +12,11 @@ Example usage: (for completion):
 
 `python tecan_converter.py Assembly_11_Tecan.gwl Assembly_check7_Echo.csv`
 
+## Error Information:  
+
+If the input file nor output file (or even both) are not specified, then the conversion script will throw an error to the user: 
+
+`Usage: python tecan_converter.py <input file> <output file>`
 ## ECHO TO TECAN CONVERSION: 
 
 To convert from Echo to Tecan, use the following command in Terminal / Command Line: 
