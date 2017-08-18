@@ -22,7 +22,9 @@ Example usage (for completion):
 
 `python echo_converter.py Assembly_check7_Echo.csv Assembly_test_Tecan.gwl`
 
-### Error: if the input file nor output file (or even both) are not specified, then the conversion script will throw an error to the user: 
+## Error Information:  
+
+If the input file nor output file (or even both) are not specified, then the conversion script will throw an error to the user: 
 
 `Usage: python echo_converter.py <input file> <output file>`
 
