@@ -1,4 +1,4 @@
-# Welcome to the TECAN-ECHO-Test-Results wiki!
+# Welcome to the TECAN-ECHO Conversion Tools wiki!
 
 The TECAN-ECHO-Test-Results wiki is essentially a walkthrough/tutorial of how to use the TECAN / ECHO converter python script, and know what types of errors/parameter issues can occur with faulty scripts. 
 
