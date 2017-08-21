@@ -10,7 +10,7 @@ To simplify my task and your "debugging / troubleshooting" workload, I have mana
 
 In addition, 2 very simple warnings to email the user the error (Gmail by default, by Boston University Server, does not allow spam messaging).
 
-TECAN conversion: 
+## TECAN conversion: 
 
 ### Category 1: Input Output Errors 
 
@@ -43,7 +43,7 @@ TECAN conversion:
 | Lack of Reservoir Liquid Warning | There is not enough water in the reservoir trough | 
 | Invalid Reservoir Volume Liquid Warning | The value entered for Reservoir Trough Volume is invalid (also needs to be in floating decimal form (example: `500.0`) | 
 
-ECHO conversion: 
+## ECHO conversion: 
 
 ### Category 4: ECHO Liquid Detection Errors (Transfer Volume)
 
