@@ -1,15 +1,5 @@
 # Common Errors / Warnings on TECAN ECHO Conversion 
 
-**Murphy's Law: What can go wrong, will go wrong. **
-
-The Conversion works perfectly, but errors can still occur with faulty input and/or output files. 
-
-Trying to capture EVERY SINGLE error from the TECAN robot or the ECHO robot is an exercise in futility. 
-
-To simplify my task and your "debugging / troubleshooting" workload, I have managed to reduce the total amount of potential errors to just a mere 6 total categories (3 for TECAN and 3 for ECHO). 
-
-In addition, 2 very simple warnings to email the user the error (Gmail by default, by Boston University Server, does not allow spam messaging).
-
 ## TECAN conversion: 
 
 ### Category 1: Input Output Errors 
@@ -45,14 +35,14 @@ In addition, 2 very simple warnings to email the user the error (Gmail by defaul
 
 ## ECHO conversion: 
 
-### Category 4: ECHO Liquid Detection Errors (Transfer Volume)
+### Category 1: ECHO Liquid Detection Errors (Transfer Volume)
 
 | Error | Meaning |
 | ------------- | ------------- |
 | Liquid Detection Error (type error) | The transfer volume is not an integer (from ECHO CSV file) | 
 | Liquid Detection Error (volume error) | The transfer volume is either negative (below 0.0) or greater than allocated transfer volume (default from CIDAR is 100.0 uL) |
 
-### Category 5: Well Error (we assume the user will not forget the plate name) 
+### Category 2: Well Error (we assume the user will not forget the plate name) 
 
 | Error | Meaning |
 | ------------- | ------------- |
