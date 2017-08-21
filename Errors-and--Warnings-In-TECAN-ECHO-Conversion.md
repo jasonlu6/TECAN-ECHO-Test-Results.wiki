@@ -1,4 +1,4 @@
-# Common Errors / Warnings on TECAN ECHO Conversion 
+# Common Errors / Warnings on TECAN-ECHO Conversion 
 
 ## TECAN conversion: 
 
