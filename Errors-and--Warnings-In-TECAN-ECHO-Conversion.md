@@ -28,13 +28,16 @@ TECAN conversion:
 |Destination Plate Error | Destination plate is missing/incorrect from the TECAN gwl file | 
 |Destination Well Error | Destination well is missing/incorrect from the TECAN gwl file | 
 
-### Category 3: Volume Error (transfer volume)
+### Category 3: Volume Error 
+
+#### Category 3a: Transfer Volume Error: 
+
 | Error | Meaning |
 | ------------- | ------------- |
 | Volume Type Error | The transfer volume from TECAN gwl file is not in proper floating decimal form (example: `4.0`) |
 | Volume Value Error | The transfer volume is either 0.0 or negative | 
 
-### Category 3b: Lack of Reservoir volume 
+#### Category 3b: Lack of Reservoir volume 
 | Error | Meaning |
 | ------------- | ------------- |
 | Lack of Reservoir Liquid Warning | There is not enough water in the reservoir trough | 
