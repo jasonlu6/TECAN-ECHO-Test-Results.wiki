@@ -17,10 +17,7 @@ TECAN conversion:
 | Error  | Meaning |
 | ------------- | ------------- |
 | `<filename>` does not exist! | The input file `<filename>` is not found in the Desktop  |
-| Cannot create file `<outfile>`  | TECAN ECHO conversion cannot create the `<outfile>`. | 
-
-## Note: Best solution:
-something is wrong with either the naming of the input file or something is wrong with where in Desktop/directory 
+| Cannot create file `<outfile>`  | TECAN ECHO conversion cannot create the `<outfile>`. |  
 
 ### Category 2: Plate + Well Errors 
 
