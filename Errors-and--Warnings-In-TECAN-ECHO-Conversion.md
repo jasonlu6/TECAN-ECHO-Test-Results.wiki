@@ -46,12 +46,11 @@ TECAN conversion:
 ECHO conversion: 
 
 ### Category 4: ECHO Liquid Detection Errors (Transfer Volume)
-### Note: first error is a type error, second is a value error 
 
 | Error | Meaning |
 | ------------- | ------------- |
-| Liquid Detection Error | The transfer volume is not an integer (from ECHO CSV file) | 
-| Liquid Detection Error | The transfer volume is either negative (below 0.0) or greater than allocated transfer volume (default from CIDAR is 100.0 uL) |
+| Liquid Detection Error (type error) | The transfer volume is not an integer (from ECHO CSV file) | 
+| Liquid Detection Error (volume error) | The transfer volume is either negative (below 0.0) or greater than allocated transfer volume (default from CIDAR is 100.0 uL) |
 
 ### Category 5: Well Error (we assume the user will not forget the plate name) 
 
