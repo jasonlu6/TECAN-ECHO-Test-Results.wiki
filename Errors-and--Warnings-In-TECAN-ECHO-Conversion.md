@@ -60,10 +60,7 @@ ECHO conversion:
 | Source Well Error | Source well is missing/incorrect from the ECHO CSV file | 
 | Destination Well Error | Destination well is missing/incorrect from the ECHO CSV file | 
 
-### Category 6: User usage error
-| Error | Meaning | 
-| ------------- | ------------- |
-| `Usage: ./echo_converter.py <input file> <output file>` | The user is missing either an input file (CSV / GWL) or output file (GWL / CSV) or potentially even both | 
+## For both TECAN and ECHO, the warnings are defined as follows: 
 
 ### Warning 1: The subject is not defined for sending TECAN / ECHO robot error 
 
